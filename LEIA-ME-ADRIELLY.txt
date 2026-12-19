@@ -1,0 +1,5 @@
+Álbum Online — Adrielly 15 anos
+Paleta: azul pérola e prata.
+ID do evento no Supabase: adrielly
+Substitua assets/moldura.png pela moldura personalizada.
+Publique os arquivos na raiz do GitHub Pages.
